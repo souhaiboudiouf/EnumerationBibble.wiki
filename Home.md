@@ -1,7 +1,7 @@
 
 # Operating System
 ## What's the distribution type? What version?
-1.cat /etc/issue
+1.cat /etc/issue <br />
 2.cat /etc/*-release
 3.  cat /etc/lsb-release      # Debian based
 4.  cat /etc/redhat-release   # Redhat based
